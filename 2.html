@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinâmica do Autocuidado</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="2.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div class="main-container">
+        <section class="intro-section">
+            <div class="grid-images">
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400');"></div>
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1448375240586-882707db888b?w=400');"></div>
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400');"></div>
+                <div class="img-placeholder" style="background-image: url('https://images.unsplash.com/photo-1517842645767-c639042777db?w=400');"></div>
+            </div>
+            
+            <div class="intro-text">
+                <h2>o que é o auto cuidado?</h2>
+                <p>O autocuidado é o conjunto de ações que você toma intencionalmente para cuidar da sua própria saúde física, mental e emocional. Trata-se de ouvir o seu corpo e a sua mente e atender às suas próprias necessidades, garantindo que você tenha energia e equilíbrio para lidar com a rotina.</p>
+                <h3>práticas:</h3>
+                <ul>
+                    <li>Escute a si mesmo;</li>
+                    <li>Escolha uma ou duas ações simples para mudar sua rotina;</li>
+                    <li>Crie uma rotina exclusiva para você.</li>
+                </ul>
+            </div>
+        </section>
+
+        <h1 class="main-title">Dinâmica do auto cuidado:</h1>
+
+        <section class="dinamica-row">
+            <div class="dinamica-text">
+                <h2>1. Autocuidado Físico</h2>
+                <p class="description">Refere-se à saúde e à manutenção do seu corpo. Quando o corpo está bem, a mente funciona melhor.</p>
+                <div class="como-praticar">
+                    <strong>Como praticar:</strong> Manter uma rotina de sono regular (dormir de 7 a 8 horas por noite), alimentar-se de forma equilibrada, beber bastante água e praticar atividades físicas que você goste (como caminhar, dançar ou praticar esportes).
+                </div>
+                <button class="btn-check" onclick="marcarLido(this)">Marcar como Lido ✓</button>
+            </div>
+            <div class="dinamica-img" style="background-image: url('https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=600');"></div>
+        </section>
+
+        <section class="dinamica-row reverse">
+            <div class="dinamica-text">
+                <h2>2. Autocuidado Emocional</h2>
+                <p class="description">Envolve a capacidade de reconhecer, aceitar e lidar com as suas emoções de forma saudável.</p>
+                <div class="como-praticar">
+                    <strong>Como praticar:</strong> Reservar um tempo para relaxar e se desligar das obrigações, expressar seus sentimentos (escrevendo ou conversando), praticar a autocompaixão (não se cobrar tanto) e aprender a dizer "não" para proteger sua saúde mental.
+                </div>
+                <button class="btn-check" onclick="marcarLido(this)">Marcar como Lido ✓</button>
+            </div>
+            <div class="dinamica-img" style="background-image: url('https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?w=600');"></div>
+        </section>
+
+        <section class="dinamica-row">
+            <div class="dinamica-text">
+                <h2>3. Autocuidado Social</h2>
+                <p class="description">Diz respeito à qualidade das suas relações e à forma como você se conecta com o mundo ao seu redor.</p>
+                <div class="como-praticar">
+                    <strong>Como praticar:</strong> Cultivar amizades que te fazem bem, passar tempo de qualidade com a família, estabelecer limites saudáveis nas relações e saber o momento certo de se afastar de ambientes ou conversas tóxicas.
+                </div>
+                <button class="btn-check" onclick="marcarLido(this)">Marcar como Lido ✓</button>
+            </div>
+            <div class="dinamica-img" style="background-image: url('https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=600');"></div>
+        </section>
+
+        <footer class="footer-section">
+            <a href="3.html"><i class="btn-finalizar"></i>Finalizar</a>
+    </div>
+
+    <script>
+        function marcarLido(button) {
+            const row = button.closest('.dinamica-row');
+            row.classList.toggle('completed');
+            
+            if (row.classList.contains('completed')) {
+                button.textContent = 'Concluído! ✨';
+                button.style.backgroundColor = '#4a5d4e';
+                button.style.color = '#ffffff';
+            } else {
+                button.textContent = 'Marcar como Lido ✓';
+                button.style.backgroundColor = '#e0e0e0';
+                button.style.color = '#2d3a2e';
+            }
+        }
+
+        // Evento para o botão finalizar
+        document.getElementById('btn-finalizar').addEventListener('click', () => {
+            // Efeito explosivo de confetes na tela
+            confetti({
+                particleCount: 180,
+                spread: 80,
+                origin: { y: 0.7 }
+            });
+            
+            setTimeout(() => {
+                alert('🎉 Maravilhoso! Você concluiu sua leitura e reflexão sobre a dinâmica de autocuidado.');
+            }, 400);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+    font-family: "Playfair Display", serif;
+}
+
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    /* Substitua pelo link real da sua imagem ou use o caminho local (ex: imagens/fundo.jpg) */
+    background-image: url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=1920'); 
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Camada que deixa a imagem levemente mais quente/escura para destacar as letras */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(220, 200, 180, 0.25); /* Tom levemente âmbar */
+    z-index: 1;
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 800px;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #000000;
+    line-height: 1.3;
+    margin-bottom: 2.5rem;
+}
+
+/* Estilização exata do botão da imagem */
+button {
+    font-family: "Playfair Display", serif;
+    font-size: 1.5rem;
+    color: #000000;
+    background-color: #dbdbdb; /* Tom cinza claro idêntico à imagem */
+    border: none;
+    border-radius: 12px; /* Cantos arredondados suaves */
+    padding: 12px 45px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+/* Efeitos dinâmicos ao passar o mouse e clicar */
+button:hover {
+    background-color: #cdcdcd;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+/* Ajuste fino para telas de celular */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.2rem;
+    }
+    button {
+        font-size: 1.2rem;
+        padding: 10px 35px;
+    }
+}

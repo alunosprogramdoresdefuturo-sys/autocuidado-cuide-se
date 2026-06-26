@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espaço de Autocuidado</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="1.css">
+</head>
+<body>
+
+    <main class="hero-section">
+        <div class="overlay"></div> 
+
+        <div class="content">
+            <h1>Bem vindo<br>ao seu espaço de autocuidado</h1>
+            <a href="2.html"><i class=btn-saiba-mais></i>Saiba mais</a>
+        </div>
+    </main>
+
+    <script>
+        const btnSaibaMais = document.getElementById('btn-saiba-mais');
+
+        btnSaibaMais.addEventListener('click', () => {
+            // Aqui você pode definir o que acontece ao clicar. 
+            // Por enquanto, ele vai abrir uma mensagem bonita na tela:
+            alert('✨ Você deu o primeiro passo para o seu momento de bem-estar! Conteúdos exclusivos em breve.');
+            
+            // Se quiser que ele redirecione para outra página no futuro, use a linha abaixo:
+            // window.location.href = "https://seusite.com/proxima-pagina";
+        });
+    </script>
+</body>
+</html>

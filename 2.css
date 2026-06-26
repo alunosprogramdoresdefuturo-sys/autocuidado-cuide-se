@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    color: #2d3a2e;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 3rem 1rem;
+}
+
+.main-container {
+    max-width: 900px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 4.5rem;
+}
+
+/* Tipografia Baseada nas Imagens */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    color: #1e251f;
+}
+
+/* Seção Inicial (Grid e Texto de Introdução) */
+.intro-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.grid-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.img-placeholder {
+    width: 100%;
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 4px;
+}
+
+.intro-text h2 {
+    font-size: 2.3rem;
+    margin-bottom: 1rem;
+}
+
+.intro-text p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    text-align: justify;
+}
+
+.intro-text h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+}
+
+.intro-text ul {
+    list-style-position: inside;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Título Central */
+.main-title {
+    font-size: 3.2rem;
+    margin-top: 1rem;
+}
+
+/* Linhas das Dinâmicas (Layout em Zigue-zague) */
+.dinamica-row {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 3.5rem;
+    align-items: center;
+    transition: all 0.4s ease;
+}
+
+.dinamica-row.reverse {
+    grid-template-columns: 0.8fr 1.2fr;
+}
+
+.dinamica-row.reverse .dinamica-text {
+    grid-column: 2;
+}
+
+.dinamica-row.reverse .dinamica-img {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.dinamica-text h2 {
+    font-size: 1.9rem;
+    margin-bottom: 0.6rem;
+}
+
+.dinamica-text .description {
+    font-size: 1.05rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+}
+
+.como-praticar {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1.8rem;
+}
+
+.dinamica-img {
+    width: 100%;
+    height: 340px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 4px;
+}
+
+/* Estilo dos Botões de Progresso */
+.btn-check {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #e8e8e8;
+    color: #2d3a2e;
+    border: none;
+    padding: 10px 22px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-check:hover {
+    background-color: #dbdbdb;
+}
+
+.dinamica-row.completed {
+    opacity: 0.65;
+}
+
+/* Seção de Finalização do Layout */
+.footer-section {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Botão Finalizar Marrom Terracota */
+#btn-finalizar {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: #ffffff;
+    background-color: #b27d63; /* Tom terracota da foto */
+    border: none;
+    border-radius: 14px;
+    padding: 12px 70px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(178, 125, 99, 0.3);
+    transition: all 0.3s ease;
+}
+
+#btn-finalizar:hover {
+    background-color: #9e6b52;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(178, 125, 99, 0.45);
+}
+
+#btn-finalizar:active {
+    transform: translateY(1px);
+}
+
+/* Design Responsivo para Telas Pequenas */
+@media (max-width: 768px) {
+    .intro-section, .dinamica-row, .dinamica-row.reverse {
+        grid-template-columns: 1fr;
+        gap: 1.8rem;
+    }
+    
+    .dinamica-row.reverse .dinamica-text,
+    .dinamica-row.reverse .dinamica-img {
+        grid-column: unset;
+        grid-row: unset;
+    }
+
+    .main-title {
+        font-size: 2.4rem;
+    }
+
+    .dinamica-img {
+        height: 250px;
+    }
+
+    #btn-finalizar {
+        font-size: 1.5rem;
+        padding: 10px 50px;
+        width: 100%;
+    }
+}

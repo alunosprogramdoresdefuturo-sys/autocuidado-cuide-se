@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obrigada por se cuidar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="3.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div class="split-screen">
+        <div class="left-panel">
+            <div class="content-box">
+                <h1 class="cursive-title">Obrigada</h1>
+                <p class="subtitle">por participar</p>
+                
+            </div>
+        </div>
+
+        <div class="right-panel"></div>
+    </div>
+
+    <script>
+        const btnFinalizar = document.getElementById('btn-finalizar');
+
+        btnFinalizar.addEventListener('click', () => {
+            // Dispara uma chuva de confetes na tela celebrando a conclusão
+            confetti({
+                particleCount: 150,
+                spread: 80,
+                origin: { y: 0.6 }
+            });
+
+            // Mensagem de sucesso
+            setTimeout(() => {
+                alert('✨ Jornada de autocuidado finalizada com sucesso! Até a próxima.');
+            }, 500);
+        });
+    </script>
+</body>
+</html>

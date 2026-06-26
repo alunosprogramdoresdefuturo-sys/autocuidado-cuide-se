@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: 'Playfair Display', serif;
+    background-color: #ffffff;
+}
+
+/* Container que divide a tela ao meio */
+.split-screen {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* Painel Esquerdo (Terracota) */
+.left-panel {
+    flex: 1;
+    background-color: #b27d63; /* Tom marrom/terracota fiel à imagem */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.content-box {
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Fonte cursiva para o "Obrigada" */
+.cursive-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 5.5rem;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    font-size: 2.2rem;
+    font-weight: 400;
+    margin-bottom: 4rem;
+    opacity: 0.95;
+}
+
+/* Botão cinza claro idêntico ao layout */
+#btn-finalizar {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: #000000;
+    background-color: #dbdbdb;
+    border: none;
+    border-radius: 14px;
+    padding: 12px 60px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+#btn-finalizar:hover {
+    background-color: #cdcdcd;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+#btn-finalizar:active {
+    transform: translateY(1px);
+}
+
+/* Painel Direito (Imagem de Meditação) */
+.right-panel {
+    flex: 1;
+    /* Imagem provisória que combina perfeitamente com o tema */
+    background-image: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1920');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Ajustes para telas menores (celulares) */
+@media (max-width: 768px) {
+    .split-screen {
+        flex-direction: column;
+    }
+    
+    .left-panel {
+        flex: 1.2;
+    }
+    
+    .right-panel {
+        flex: 0.8;
+    }
+
+    .cursive-title {
+        font-size: 4rem;
+    }
+
+    .subtitle {
+        font-size: 1.8rem;
+        margin-bottom: 2.5rem;
+    }
+
+    #btn-finalizar {
+        font-size: 1.4rem;
+        padding: 10px 40px;
+    }
+}
